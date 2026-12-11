@@ -1,0 +1,59 @@
+﻿<Window x:Class="raboch_proect.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:raboch_proect"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="600" WindowStartupLocation="CenterScreen" Loaded="Window_Loaded">
+    <Grid>
+        <Button x:Name="buttonEnter" Content="Войти" HorizontalAlignment="Center" Margin="0,520,0,0" VerticalAlignment="Top" Height="48" Width="135" Click="Button_Click_1"/>
+        <TextBox x:Name="login" HorizontalAlignment="Left" Margin="203,111,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="235" Height="24"/>
+        <TextBox x:Name="pasword" HorizontalAlignment="Left" Margin="203,171,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="235" Height="26"/>
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="106,109,0,0" VerticalAlignment="Top"/>
+        <Label Content="Пароль" HorizontalAlignment="Left" Margin="106,169,0,0" VerticalAlignment="Top"/>
+        <Image x:Name="ib1" HorizontalAlignment="Left" Height="100" Margin="187,267,0,0" VerticalAlignment="Top" Width="100" Source="/Screenshot 2026-11-28 093053.png"  RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform x:Name="angel1" Angle="0"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Image x:Name="ib2" HorizontalAlignment="Left" Height="100" Margin="304,267,0,0" VerticalAlignment="Top" Width="100" Source="/Screenshot 2026-11-28 093100.png" RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform x:Name="angel2" Angle="0"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Image x:Name="ib3" HorizontalAlignment="Left" Height="100" Margin="189,379,0,0" VerticalAlignment="Top" Width="100" Source="/Screenshot 2026-11-28 093107.png" RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform x:Name="angel3" Angle="0"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Image x:Name="ib4" HorizontalAlignment="Left" Height="100" Margin="304,379,0,0" VerticalAlignment="Top" Width="100" Source="/Screenshot 2026-11-28 093116.png" RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform x:Name="angel4" Angle="0"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Button Content="Собрать капчу" HorizontalAlignment="Left" Margin="256,235,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <Label Content="Авторизация" HorizontalAlignment="Left" Margin="221,39,0,0" VerticalAlignment="Top" FontSize="24"/>
+
+    </Grid>
+</Window>

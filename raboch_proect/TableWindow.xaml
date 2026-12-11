@@ -1,0 +1,20 @@
+﻿<Window x:Class="raboch_proect.TableWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:raboch_proect"
+        mc:Ignorable="d"
+        Title="TableWindow" Height="450" Width="400" WindowStartupLocation="CenterScreen" >
+    <Grid x:Name="adminwiew">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="0*"/>
+        </Grid.ColumnDefinitions>
+        <DataGrid x:Name="usersgrid" d:ItemsSource="{d:SampleData ItemCount=5}" Visibility="Hidden"/>
+        <Button x:Name="buttonTable" Content="Открыть таблицу" HorizontalAlignment="Center" Margin="0,368,0,0" VerticalAlignment="Top" Height="34" Width="164" Visibility="Hidden" Click="buttonTable_Click" Background="#FFE99292"/>
+        <Button x:Name="insertBut" Content="Добавить" HorizontalAlignment="Left" Margin="24,323,0,0" VerticalAlignment="Top" Height="34" Width="164" Visibility="Hidden" Background="#FFE99292" Click="insertBut_Click"/>
+        <Button x:Name="saveBut" Content="Сохранить" HorizontalAlignment="Left" Margin="208,323,0,0" VerticalAlignment="Top" Height="34" Width="164"  Background="#FFE99292" Click="saveBut_Click" Visibility="Hidden"/>
+
+    </Grid>
+</Window>
